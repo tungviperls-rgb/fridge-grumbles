@@ -20,7 +20,7 @@ eaten by roommate with a 'sorry' note / refrigerated apology.
 9. 2 a.m. again: shredded cheese by the handful, then you blame me when the bag feels light.
 10. Your yogurt cultures are older than your last relationship, and unlike you, they are thriving.
 11. You blame the smell on me while your 19-day fish perfumes the eggs, the butter, and my self-respect.
-12. You stare into me like dinner will respawn; the leftovers have not changed since your last three visits.
+12. A steaming pot at midnight is not cooling; I spent six hours sweating through my coils for you.
 13. You stare into me like dinner will respawn; the leftovers have not changed since your last three visits.
 14. Every hip-check slams my door and rattles 11 jars; none of that applause is for you.
 15. You bought spinach for a healthier life; it is now green soup in a bag with your name on it.
